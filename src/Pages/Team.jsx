@@ -68,7 +68,7 @@ function Team() {
                 </div>
               </div>
             </div>
-            <div
+            {/* <div
               className="col-lg-6 col-md-6 wow fadeInUp "
               data-wow-delay="0.3s"
             >
@@ -109,44 +109,49 @@ function Team() {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
             <div
-              className="col-lg-4 col-md-6 wow fadeInUp"
+              className="col-lg-6 col-md-6 wow fadeInUp"
               data-wow-delay="0.5s"
             >
               <div className="team-item rounded">
-                <img className="img-fluid" src={PARULPANDYA} alt />
+                <img className="img-fluid" src={ DARSHNAPANDYA} alt />
                 <div className="text-center p-4">
-                  <h5>Parul Pandya</h5>
-                  <span>Director</span>
+                  <h5>Darshana Pandya</h5>
+                  <span> Director </span>
                 </div>
                 <div
                   style={{ background: "#dcfcf4" }}
                   className="team-text text-center p-4"
                 >
-                  <h5>Parul Pandya</h5>
+                  <h5>Darshana Pandya</h5>
                   <p>Director</p>
                   <div className="d-flex justify-content-center">
-                    <a className="btn btn-square btn-light m-1" 
-                    href="https://www.instagram.com/primewealthcare_imf/"
-                    target="_blank">
-                     <i className="fab fa-instagram" />
-                    </a>
-                    <a className="btn btn-square btn-light m-1"
-                    href="https://www.facebook.com/primewealthcaresolution/"
-                    target="_blank"
+                    <a
+                      className="btn btn-square btn-light m-1"
+                      href="https://www.instagram.com/primewealthcare_imf/"
+                      target="_blank"
                     >
-                     <i className="fab fa-facebook-f" />
+                      <i className="fab fa-instagram" />
                     </a>
-                    <a className="btn btn-square btn-light m-1"
-                     href="https://www.linkedin.com/company/prime-wealthcare-solution-pvt-ltd/"
-                     target="_blank"
-                     >
-                     <i className="fab fa-linkedin-in" />
+                    <a
+                      className="btn btn-square btn-light m-1"
+                      href="https://www.facebook.com/primewealthcaresolution/"
+                      target="_blank"
+                    >
+                      <i className="fab fa-facebook-f" />
+                    </a>
+                    <a
+                      className="btn btn-square btn-light m-1"
+                      href="https://www.linkedin.com/company/prime-wealthcare-solution-pvt-ltd/"
+                      target="_blank"
+                    >
+                      <i className="fab fa-linkedin-in" />
                     </a>
                   </div>
                 </div>
               </div>
+              
             </div>
             <div
               className="col-lg-4 col-md-6 wow fadeInUp"
@@ -195,45 +200,41 @@ function Team() {
               data-wow-delay="0.7s"
             >
               <div className="team-item rounded">
-                <img className="img-fluid" src={ DARSHNAPANDYA} alt />
+                <img className="img-fluid" src={PARULPANDYA} alt />
                 <div className="text-center p-4">
-                  <h5>Darshana Pandya</h5>
-                  <span> Director </span>
+                  <h5>Parul Pandya</h5>
+                  <span>Director</span>
                 </div>
                 <div
                   style={{ background: "#dcfcf4" }}
                   className="team-text text-center p-4"
                 >
-                  <h5>Darshana Pandya</h5>
+                  <h5>Parul Pandya</h5>
                   <p>Director</p>
                   <div className="d-flex justify-content-center">
-                    <a
-                      className="btn btn-square btn-light m-1"
-                      href="https://www.instagram.com/primewealthcare_imf/"
-                      target="_blank"
-                    >
-                      <i className="fab fa-instagram" />
+                    <a className="btn btn-square btn-light m-1" 
+                    href="https://www.instagram.com/primewealthcare_imf/"
+                    target="_blank">
+                     <i className="fab fa-instagram" />
                     </a>
-                    <a
-                      className="btn btn-square btn-light m-1"
-                      href="https://www.facebook.com/primewealthcaresolution/"
-                      target="_blank"
+                    <a className="btn btn-square btn-light m-1"
+                    href="https://www.facebook.com/primewealthcaresolution/"
+                    target="_blank"
                     >
-                      <i className="fab fa-facebook-f" />
+                     <i className="fab fa-facebook-f" />
                     </a>
-                    <a
-                      className="btn btn-square btn-light m-1"
-                      href="https://www.linkedin.com/company/prime-wealthcare-solution-pvt-ltd/"
-                      target="_blank"
-                    >
-                      <i className="fab fa-linkedin-in" />
+                    <a className="btn btn-square btn-light m-1"
+                     href="https://www.linkedin.com/company/prime-wealthcare-solution-pvt-ltd/"
+                     target="_blank"
+                     >
+                     <i className="fab fa-linkedin-in" />
                     </a>
                   </div>
                 </div>
               </div>
             </div>
            
-            <div
+            {/* <div
               className="col-lg-4 col-md-6 wow fadeInUp"
               data-wow-delay="0.7s"
             >
@@ -274,8 +275,8 @@ function Team() {
                   </div>
                 </div>
               </div>
-            </div>
-            <div
+            </div> */}
+            {/* <div
               className="col-lg-4 col-md-6 wow fadeInUp"
               data-wow-delay="0.7s"
             >
@@ -316,7 +317,7 @@ function Team() {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
             <div
               className="col-lg-4 col-md-6 wow fadeInUp"
               data-wow-delay="0.7s"
